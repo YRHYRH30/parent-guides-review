@@ -1,0 +1,321 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>השראות למדיה קראנץ</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;700;800&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Heebo;font-weight:100 900;font-display:swap;src:url(fonts/Heebo-Hebrew.woff2) format("woff2");unicode-range:U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Heebo;font-weight:100 900;font-display:swap;src:url(fonts/Heebo-Latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+02BB-02BC,U+02C6,U+02DA,U+02DC,U+2000-206F,U+2074,U+20AC,U+2122,U+2191,U+2193,U+2212,U+2215,U+FEFF,U+FFFD}
+:root{
+  --bg:#f6f1e8;
+  --paper:#fffdf9;
+  --ink:#1c1814;
+  --muted:#6b635a;
+  --line:#e6ddd0;
+  --accent:#b42318;
+  --accent-soft:#f8e6e3;
+  --ok:#1f7a3a;
+  --ok-soft:#e5f5ea;
+  --shadow:0 10px 30px rgba(28,24,20,.08);
+}
+*{box-sizing:border-box}
+html,body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Heebo,system-ui,Arial,sans-serif}
+body{min-height:100vh}
+a{color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:20px 16px 80px}
+header.top{position:sticky;top:0;z-index:40;background:rgba(246,241,232,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding:12px 0 10px}
+.top-inner{max-width:1180px;margin:0 auto;padding:0 16px;display:flex;flex-wrap:wrap;gap:10px 16px;align-items:center;justify-content:space-between}
+.brand h1{margin:0;font-size:22px;font-weight:800;letter-spacing:-.02em}
+.brand p{margin:2px 0 0;color:var(--muted);font-size:13px}
+.tools{display:flex;flex-wrap:wrap;gap:8px;align-items:center}
+.tools button{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:7px 14px;font:650 13px/1 Heebo,system-ui,sans-serif;cursor:pointer}
+.tools button:hover{border-color:#c9beb0}
+#status{min-height:18px;font-size:13px;color:var(--ok);font-weight:700}
+#status.warn{color:#9a4a12}
+#progress{font-size:13px;color:var(--muted);font-weight:500}
+.intro{margin:22px 0 8px;color:var(--muted);max-width:740px}
+.filters{position:sticky;top:68px;z-index:30;background:rgba(246,241,232,.92);backdrop-filter:blur(12px);padding:8px 0 12px;display:flex;flex-wrap:wrap;gap:8px}
+.filters button{border:1px solid var(--line);background:#fff;color:var(--ink);border-radius:999px;padding:8px 14px;font:700 13px/1 Heebo,system-ui,sans-serif;cursor:pointer}
+.filters button:hover{border-color:#c9beb0}
+.filters button[aria-pressed="true"]{background:var(--ink);color:#fff;border-color:var(--ink)}
+section.concept{margin:28px 0 10px}
+section.concept h2{margin:0 0 4px;font-size:22px;font-weight:800}
+section.concept .sub{margin:0 0 16px;color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;box-shadow:var(--shadow);padding:14px 14px 16px;display:flex;flex-direction:column;gap:10px}
+.meta-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center}
+.badge{display:inline-block;background:var(--accent-soft);color:var(--accent);border-radius:999px;padding:3px 9px;font:700 11px/1.4 Heebo,system-ui,sans-serif}
+.badge.bonus{background:#efe8ff;color:#5b3db5}
+.card h3{margin:0;font-size:18px;font-weight:800;line-height:1.35}
+.byline{color:var(--muted);font-size:13px}
+.player{background:#111;border-radius:16px;overflow:hidden;display:flex;align-items:center;justify-content:center;max-height:min(68vh,620px)}
+.player video{display:block;width:100%;height:auto;max-height:min(68vh,620px);aspect-ratio:9/16;object-fit:contain;background:#000;vertical-align:middle}
+.notes{display:flex;flex-direction:column;gap:10px}
+.field label{display:block;font-weight:800;font-size:13px;margin:0 0 5px}
+.field.liked label{color:var(--ok)}
+.field.disliked label{color:var(--accent)}
+.field textarea{width:100%;min-height:72px;resize:vertical;border:1px solid var(--line);border-radius:12px;padding:10px 12px;font:15px/1.45 Heebo,system-ui,sans-serif;background:#fff;color:var(--ink);outline:none}
+.field textarea:focus{border-color:#1c1814;box-shadow:0 0 0 3px rgba(28,24,20,.08)}
+footer.site{margin:48px 0 0;color:var(--muted);font-size:13px}
+.hidden{display:none !important}
+@media (max-width:700px){
+  .brand h1{font-size:19px}
+  .filters{top:86px}
+  .player, .player video{max-height:min(62vh,560px)}
+}
+</style>
+</head>
+<body>
+<header class="top">
+  <div class="top-inner">
+    <div class="brand">
+      <h1>השראות למדיה קראנץ</h1>
+      <p>19 שורטס להשראה. מתחת לכל סרטון: מה אהבתי, ומה לא אהבתי.</p>
+    </div>
+    <div class="tools">
+      <span id="progress">עוד לא מילאת הערות</span>
+      <span id="status"></span>
+      <button type="button" id="copy-all">העתק את כל ההערות</button>
+    </div>
+  </div>
+</header>
+<div class="wrap">
+  <p class="intro">תסתכל, תכתוב מה תפס אותך ומה פחות, וההערות נשמרות אוטומטית. הסרטונים הם השראה לפורמט, לא להעתקה של הקליפ עצמו.</p>
+  <nav class="filters" id="filters" aria-label="סינון לפי קונספט"></nav>
+  <div id="sections"></div>
+  <footer class="site">צפיות מעודכנות ל-30.11.2026. קובץ מקומי נשמר גם במחשב הזה אם האתר לא נפתח.</footer>
+</div>
+<script>
+const STORE='https://riddle-store-yh.netlify.app/api/store?id=';
+const NOTES_KEY='4e2c2ada-69f9-4cf3-8a58-3f7407d59955';
+const LS_KEY='crunch-insp-notes:'+NOTES_KEY;
+const CONCEPTS=[
+  {id:'mgmt',name:'סודות הניהול',sub:'סיפור קצר על אדם מצליח או על טקטיקה עסקית, בלי להופיע על המסך.'},
+  {id:'history',name:'היום בהיסטוריה היהודית',sub:'סיפור עם טוויסט, לא הרצאה יבשה.'},
+  {id:'myths',name:'מנפצים מיתוסים',sub:'חשבת ש... תן לי להראות לך. כולל בונוס בעברית של מר שיבולת.'},
+  {id:'inspire',name:'השראה',sub:'נאום או כלל אחד, בי-רול, וכתוביות גדולות.'},
+  {id:'chizuk',name:'מחזק (יהודי מרגש)',sub:'הרגע עצמו הוא ההוק. קצר מאוד.'},
+  {id:'headline',name:'מאחורי הכותרת',sub:'כולם מדברים על זה. רגע, מה זה בעצם?'}
+];
+const VIDEOS=[
+  {id:'Bb3hIogNaGc',concept:'mgmt',title:'מר ביסט מסביר את האלגוריתם של יוטיוב ב-46 שניות',channel:'MagnatesMedia',views:'4.1 מיליון',duration:'46 שנ\u2032',badge:'סודות הניהול'},
+  {id:'A1zK48vHp3k',concept:'mgmt',title:'טקטיקת תמחור מצחיקה',channel:'MagnatesMedia',views:'2.0 מיליון',duration:'32 שנ\u2032',badge:'סודות הניהול'},
+  {id:'xxO81tbylKs',concept:'mgmt',title:'הסיפור של חברת התעופה של ריצ׳רד ברנסון',channel:'MagnatesMedia',views:'272 אלף',duration:'42 שנ\u2032',badge:'סודות הניהול'},
+  {id:'ah0PwBYiurQ',concept:'history',title:'איך קמה מדינת ישראל',channel:'The Infographics Show',views:'1.5 מיליון',duration:'59 שנ\u2032',badge:'היום בהיסטוריה היהודית'},
+  {id:'iqfa2amwE6k',concept:'history',title:'מה היה הטלאי היהודי?',channel:'Yad Vashem',views:'568 אלף',duration:'83 שנ\u2032',badge:'היום בהיסטוריה היהודית'},
+  {id:'QjD83I2dtfc',concept:'history',title:'האישה היהודייה שהפכה למודיעה של הגסטפו',channel:'Unpacked',views:'131 אלף',duration:'60 שנ\u2032',badge:'היום בהיסטוריה היהודית'},
+  {id:'ttuKeS5k4Uo',concept:'myths',title:'איך תפרים עובדים',channel:'Zack D. Films',views:'255.9 מיליון',duration:'31 שנ\u2032',badge:'מנפצים מיתוסים'},
+  {id:'kP7l1agsTzQ',concept:'myths',title:'שאלת הראיון של גוגל שכולם טועים בה',channel:'Veritasium',views:'13.4 מיליון',duration:'60 שנ\u2032',badge:'מנפצים מיתוסים'},
+  {id:'efQ3ao-UUt8',concept:'myths',title:'עד איזה עומק מגיעות אסדות נפט?',channel:'Cleo Abram',views:'10.0 מיליון',duration:'49 שנ\u2032',badge:'מנפצים מיתוסים'},
+  {id:'i8BE8Vv4HFU',concept:'myths',title:'כל 100 שנה יש רעידת אדמה ענקית בישראל?!',channel:'מר שיבולת SHIB',views:'418 אלף',duration:'53 שנ\u2032',badge:'מנפצים מיתוסים',bonus:true},
+  {id:'XkNxDLWL3AU',concept:'inspire',title:'מוטיבציית 3 בלילה של דיוויד גוגינס',channel:'Hustle Reality',views:'14.1 מיליון',duration:'58 שנ\u2032',badge:'השראה'},
+  {id:'HEpGC9Mq7Bk',concept:'inspire',title:'אימון הכוחות המיוחדים, דיוויד גוגינס',channel:'Raise Your Ambition',views:'4.9 מיליון',duration:'43 שנ\u2032',badge:'השראה'},
+  {id:'VYxg9fGQ33s',concept:'inspire',title:'ההרגל שישנה לכם את החיים, מל רובינס',channel:'Zeno App',views:'2.2 מיליון',duration:'60 שנ\u2032',badge:'השראה'},
+  {id:'GHTMsULJ-9k',concept:'chizuk',title:'חייל מפתיע את הבנות',channel:'Meaningful Minute',views:'1.0 מיליון',duration:'25 שנ\u2032',badge:'מחזק'},
+  {id:'hZLtIP-UXIc',concept:'chizuk',title:'אמא מברכת חייל לפני יציאה',channel:'Meaningful Minute',views:'809 אלף',duration:'15 שנ\u2032',badge:'מחזק'},
+  {id:'z3j6f-_WA4o',concept:'chizuk',title:'חייל מפתיע את הבן',channel:'Meaningful Minute',views:'618 אלף',duration:'17 שנ\u2032',badge:'מחזק'},
+  {id:'sSvbLk-6eIA',concept:'headline',title:'הטסלה הזאת פשוט עפה. איך??',channel:'Cleo Abram',views:'3.7 מיליון',duration:'60 שנ\u2032',badge:'מאחורי הכותרת'},
+  {id:'SVPFcEN2DRI',concept:'headline',title:'למה העיר הכי גדולה בעולם נמצאת במונגוליה?',channel:'RealLifeLore',views:'1.6 מיליון',duration:'55 שנ\u2032',badge:'מאחורי הכותרת'},
+  {id:'NZ0MA24EII4',concept:'headline',title:'מה באמת קרה לשכבת האוזון?',channel:'Cleo Abram',views:'1.4 מיליון',duration:'36 שנ\u2032',badge:'מאחורי הכותרת'}
+];
+
+let state={v:1,updated:null,items:{}};
+let saveTimer=null;
+let filter='all';
+
+const $status=document.getElementById('status');
+const $progress=document.getElementById('progress');
+
+function emptyItem(){return {liked:'',disliked:''}}
+function item(id){if(!state.items[id])state.items[id]=emptyItem();return state.items[id]}
+function filledCount(){
+  return VIDEOS.filter(v=>{
+    const it=state.items[v.id]||emptyItem();
+    return (it.liked||'').trim()||(it.disliked||'').trim();
+  }).length;
+}
+function setStatus(t,warn){
+  $status.textContent=t;
+  $status.classList.toggle('warn',!!warn);
+}
+function updateProgress(){
+  const n=filledCount();
+  $progress.textContent=n?('מילאת הערות על '+n+' מתוך 19 סרטונים'):'עוד לא מילאת הערות';
+}
+function toLS(){try{localStorage.setItem(LS_KEY,JSON.stringify(state))}catch(e){}}
+
+async function sget(){
+  const r=await fetch(STORE+NOTES_KEY,{cache:'no-store'});
+  if(r.status===404)return null;
+  if(!r.ok)throw new Error('get '+r.status);
+  return r.json();
+}
+async function sput(data){
+  const r=await fetch(STORE+NOTES_KEY,{method:'PUT',headers:{'Content-Type':'application/json'},body:JSON.stringify(data)});
+  if(!r.ok)throw new Error('put '+r.status);
+}
+
+async function load(){
+  try{
+    const remote=await sget();
+    if(remote&&typeof remote==='object'&&remote.items){
+      state=remote;
+      toLS();
+      setStatus('');
+    }else if(remote&&Array.isArray(remote)){
+      // compatibility if an array was stored
+      state={v:1,updated:null,items:{}};
+      remote.forEach(n=>{
+        if(!n||!n.video)return;
+        const it=item(n.video);
+        if(n.scope==='liked')it.liked=n.text||'';
+        if(n.scope==='disliked')it.disliked=n.text||'';
+      });
+      toLS();
+    }else{
+      const ls=localStorage.getItem(LS_KEY);
+      if(ls)state=JSON.parse(ls);
+    }
+  }catch(e){
+    try{const ls=localStorage.getItem(LS_KEY);if(ls)state=JSON.parse(ls)}catch(_){}
+    setStatus('אין חיבור כרגע. נשמר אצלך במחשב',true);
+  }
+  hydrateFields();
+  updateProgress();
+}
+
+function hydrateFields(){
+  VIDEOS.forEach(v=>{
+    const it=item(v.id);
+    const a=document.getElementById('liked-'+v.id);
+    const b=document.getElementById('disliked-'+v.id);
+    if(a)a.value=it.liked||'';
+    if(b)b.value=it.disliked||'';
+  });
+}
+
+function scheduleSave(){
+  updateProgress();
+  toLS();
+  setStatus('שומר…');
+  clearTimeout(saveTimer);
+  saveTimer=setTimeout(flushSave,800);
+}
+async function flushSave(){
+  clearTimeout(saveTimer);
+  saveTimer=null;
+  state.updated=new Date().toISOString();
+  toLS();
+  try{
+    await sput(state);
+    setStatus('נשמר ✓');
+  }catch(e){
+    setStatus('לא נשמר בענן. נשמר אצלך במחשב',true);
+  }
+}
+
+function renderFilters(){
+  const nav=document.getElementById('filters');
+  const pills=[{id:'all',name:'הכול'}].concat(CONCEPTS);
+  nav.innerHTML=pills.map(p=>`<button type="button" data-filter="${p.id}" aria-pressed="${filter===p.id?'true':'false'}">${p.name}</button>`).join('');
+  nav.onclick=e=>{
+    const b=e.target.closest('button[data-filter]');
+    if(!b)return;
+    filter=b.dataset.filter;
+    applyFilter();
+    renderFilters();
+    window.scrollTo({top:0,behavior:'smooth'});
+  };
+}
+
+function applyFilter(){
+  document.querySelectorAll('section.concept').forEach(sec=>{
+    sec.classList.toggle('hidden',filter!=='all'&&sec.dataset.concept!==filter);
+  });
+}
+
+function renderSections(){
+  const root=document.getElementById('sections');
+  root.innerHTML=CONCEPTS.map(c=>{
+    const vids=VIDEOS.filter(v=>v.concept===c.id);
+    return `<section class="concept" data-concept="${c.id}" id="sec-${c.id}">
+      <h2>${c.name}</h2>
+      <p class="sub">${c.sub}</p>
+      <div class="grid">${vids.map(cardHTML).join('')}</div>
+    </section>`;
+  }).join('');
+  root.querySelectorAll('video').forEach(v=>{
+    v.addEventListener('play',()=>{
+      root.querySelectorAll('video').forEach(o=>{if(o!==v)o.pause()});
+    });
+  });
+  root.addEventListener('input',onField);
+  root.addEventListener('blur',onField,{capture:true});
+}
+
+function cardHTML(v){
+  const bonus=v.bonus?'<span class="badge bonus">בונוס בעברית</span>':'';
+  return `<article class="card" data-id="${v.id}">
+    <div class="meta-row"><span class="badge">${v.badge}</span>${bonus}</div>
+    <h3>${v.title}</h3>
+    <div class="byline">${v.channel} · ${v.views} צפיות · ${v.duration}</div>
+    <div class="player">
+      <video controls playsinline preload="metadata" src="videos/${v.id}.mp4"></video>
+    </div>
+    <div class="notes">
+      <div class="field liked">
+        <label for="liked-${v.id}">מה אהבתי</label>
+        <textarea id="liked-${v.id}" data-id="${v.id}" data-field="liked" rows="3" placeholder="מה אהבתי בסרטון הזה..."></textarea>
+      </div>
+      <div class="field disliked">
+        <label for="disliked-${v.id}">מה לא אהבתי</label>
+        <textarea id="disliked-${v.id}" data-id="${v.id}" data-field="disliked" rows="3" placeholder="מה לא אהבתי בסרטון הזה..."></textarea>
+      </div>
+    </div>
+  </article>`;
+}
+
+function onField(e){
+  const t=e.target;
+  if(!t.matches('textarea[data-id]'))return;
+  item(t.dataset.id)[t.dataset.field]=t.value;
+  if(e.type==='blur')flushSave();
+  else scheduleSave();
+}
+
+document.getElementById('copy-all').onclick=async()=>{
+  const lines=['הערות על השראות מדיה קראנץ',''];
+  CONCEPTS.forEach(c=>{
+    const vids=VIDEOS.filter(v=>v.concept===c.id);
+    const block=vids.map(v=>{
+      const it=item(v.id);
+      const liked=(it.liked||'').trim();
+      const disliked=(it.disliked||'').trim();
+      if(!liked&&!disliked)return '';
+      return `${v.title} (${v.channel})\nמה אהבתי: ${liked||'—'}\nמה לא אהבתי: ${disliked||'—'}`;
+    }).filter(Boolean);
+    if(block.length){
+      lines.push('— '+c.name+' —');
+      lines.push(block.join('\n\n'));
+      lines.push('');
+    }
+  });
+  const text=lines.join('\n').trim()||'עדיין אין הערות.';
+  try{
+    await navigator.clipboard.writeText(text);
+    setStatus('ההערות הועתקו ✓');
+  }catch(e){
+    prompt('העתיקו מכאן:',text);
+  }
+};
+
+renderFilters();
+renderSections();
+load();
+</script>
+</body>
+</html>
