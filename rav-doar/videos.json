@@ -5,11 +5,15 @@
       "name": "מתארחים בשבת",
       "title": "מתארחים בשבת חנוכה — איפה מדליקים",
       "poster": "mitarchim.jpg",
-      "duration": "1:08",
+      "duration": "1:05",
       "versions": [
         {
           "file": "mitarchim-A-v1.mp4",
           "label": "גרסה א׳ — עם הברכה «ושוב שלום לחברי קהילת כסף חכם»"
+        },
+        {
+          "file": "mitarchim-B-v1.mp4",
+          "label": "גרסה ב׳ — בלי הברכה"
         }
       ]
     },
