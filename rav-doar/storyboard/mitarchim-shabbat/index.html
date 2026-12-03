@@ -1,0 +1,135 @@
+<!doctype html><html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>סטוריבורד · מתארחים בשבת</title><style>
+@font-face{font-family:Heebo;font-weight:500;src:url(fonts/heebo-hebrew-500.woff2)}
+@font-face{font-family:Heebo;font-weight:700;src:url(fonts/heebo-hebrew-700.woff2)}
+@font-face{font-family:Heebo;font-weight:800;src:url(fonts/heebo-hebrew-800.woff2)}
+:root{--b:#18182a;--o:#e8963a;--soft:#f4f3f9;--line:#dcdae8}
+*{box-sizing:border-box}body{margin:0;font-family:Heebo,sans-serif;background:linear-gradient(#ecebf3,#fbf7ef);color:#18182a}
+header{background:radial-gradient(ellipse at 80% 0,#2c2c4a,#18182a);color:#fff;padding:22px 20px}
+header h1{margin:0;font-size:26px}header p{margin:6px 0 0;opacity:.85}
+.tag{display:inline-block;background:#e8963a;color:#18182a;font-weight:800;font-size:12px;padding:2px 8px;border-radius:20px;margin-inline-start:8px}
+.wrap{max-width:1180px;margin:0 auto;padding:16px;display:grid;grid-template-columns:340px 1fr;gap:18px}
+.side{position:sticky;top:10px;align-self:start}
+.card{background:#fff;border:1px solid var(--line);border-radius:14px;padding:14px;margin-bottom:14px;box-shadow:0 6px 18px rgba(24,24,42,.08)}
+video.pv{width:100%;border-radius:10px;background:#000;aspect-ratio:9/16}
+h2{font-size:19px;margin:0 0 10px}.tc{font-weight:800;color:#c0661a;cursor:pointer;white-space:nowrap;font-variant-numeric:tabular-nums}
+.shot{display:grid;grid-template-columns:150px 1fr;gap:12px;padding:12px 0;border-top:1px solid var(--line)}.shot:first-of-type{border-top:0}
+.badge{display:inline-block;font-size:13px;font-weight:700;padding:2px 9px;border-radius:20px;margin-inline-start:6px}.full{background:#e6f3ec;color:#1f6b45}.split{background:#fdeedd;color:#9a4f10}
+.vis{width:150px;border-radius:9px;overflow:hidden;background:#2a2a40;color:#fff;font-size:12px;display:flex;align-items:center;justify-content:center;aspect-ratio:3/2;text-align:center;padding:8px;line-height:1.3}
+.capsin{font-size:14px;color:#555;margin-top:4px}.prompt{font-size:12px;color:#888;margin-top:4px;direction:ltr;text-align:left}
+.ae{font-size:13px;background:#fff7ec;border-right:4px solid var(--o);padding:8px 10px;margin-top:8px;border-radius:8px;line-height:1.45}
+textarea{width:100%;font:inherit;font-size:14px;border:1px solid var(--line);border-radius:9px;padding:6px 8px;min-height:38px;margin-top:6px}
+button{font:inherit;font-weight:700;border:0;border-radius:9px;padding:7px 14px;background:var(--b);color:#fff;cursor:pointer}button.o{background:var(--o);color:#18182a}
+.caprow{display:grid;grid-template-columns:110px 1fr;gap:8px;align-items:center;padding:3px 0}
+.caprow input{font:inherit;font-size:16px;padding:6px 8px;border:1px solid var(--line);border-radius:8px;width:100%}.caprow input.ed{border-color:var(--o);background:#fff7ec}
+.mus{display:flex;align-items:center;gap:8px;padding:5px 0}.mus audio{height:34px;flex:1}
+.ok{color:#1f6b45;font-weight:700}.muted{color:#888;font-size:13px}.warn{background:#fff3e0;border-radius:10px;padding:10px 12px;margin:8px 0;line-height:1.5}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:8px}.gallery img,.sheet{width:100%;border-radius:10px;display:block}
+.gallery.wide{grid-template-columns:1fr}
+.ver{border:1px solid var(--line);border-radius:10px;padding:10px;margin:8px 0}
+@media(max-width:820px){.wrap{grid-template-columns:1fr}.side{position:static}video.pv{max-height:60vh}.shot{grid-template-columns:110px 1fr}.vis{width:110px}.gallery{grid-template-columns:1fr}}
+
+.warn{background:#fff3e0;border:1px solid #e8c48a;border-radius:10px;padding:10px 12px;margin:8px 0;line-height:1.5}
+.openpt{background:#fff7ec;border:1px solid #e8c48a;border-radius:12px;padding:12px 14px;margin:8px 0;line-height:1.55}
+.openpt h3{margin:0 0 6px;font-size:16px}
+.flag{border-color:#c0661a!important;background:#fff7ec!important}
+.flagrow{align-items:start}
+.bgimg{width:100%;border-radius:10px;aspect-ratio:9/16;object-fit:cover;display:block}
+
+</style></head><body>
+<header>
+  <h1>סטוריבורד · מתארחים בשבת <span class="tag">שלב 1 · לאישור</span></h1>
+  <p>68.6 שניות · רקע הסטודיו מ-v6 (נבחר 3.12) · שתי גרסאות (עם ברכה / בלי) · כתוביות, מוזיקה ואלמנטים בסגנון After Effects (תכנון בלבד)</p>
+</header>
+<div class="wrap"><div class="side">
+<div class="card">
+  <video class="pv" id="pv" src="preview.mp4" controls playsinline preload="metadata"></video>
+  <div class="muted">תצוגה מקוּוְת על רקע הסטודיו מ-v6 שנבחר ב-3.12. לחיצה על טיימקוד קופצת לשם.</div>
+</div>
+<div class="card"><h2>🎵 מוזיקה</h2><div id="music"></div><div class="muted" id="mood"></div></div>
+<div class="card"><h2>🖼️ רקע</h2>
+  <img src="bg-studio.jpg" alt="רקע הסטודיו שנבחר" style="width:100%;border-radius:10px;aspect-ratio:9/16;object-fit:cover">
+  <div class="muted" style="margin-top:8px" id="bgnote"></div>
+</div>
+<div class="card"><h2>✅ אישור</h2>
+  <div class="warn">האתר עדיין מקומי ולא פורסם. כפתור האישור יעבוד אחרי הפרסום, כשיהודה יבחר רקע.</div>
+  <div id="appr" class="muted">טוען…</div>
+  <textarea id="gen" placeholder="הערה כללית (לא חובה)"></textarea>
+  <button class="o" id="approve">מאשר את הסטוריבורד, אפשר לרנדר</button>
+</div>
+</div><div>
+
+<div class="card" id="openPoints"><h2>📌 נקודות פתוחות — נשמח להערה</h2>
+<div class="openpt"><h3>🎵 מוזיקה</h3>יהודה רוצה פעימה ברורה. הטראק הנוכחי בספרייה הוא רגוע, בסביבות 99–100 BPM, עוצמה קבועה (0.055), בלי הדממה תחת הדיבור. אפשר לבחור טראק למטה או לכתוב כאן / בהערה כללית אם צריך משהו אחר.</div>
+</div>
+<div class="card"><h2>✂️ שתי גרסאות? בדיקת «כסף חכם»</h2>
+  <div class="warn" id="verWarn"></div>
+  <div id="versions"></div>
+</div>
+<div class="card"><h2>🟢 איכות הקי (מסך ירוק)</h2>
+  <p id="keySum"></p>
+  <div class="gallery wide"><img class="sheet" src="key/sheet_before_after.jpg" alt="לפני ואחרי"></div>
+  <div class="muted">למעלה: הגולמי עם המסך הירוק. למטה: אחרי קי, על הרקע הזמני.</div>
+  <div class="gallery wide" style="margin-top:10px"><img class="sheet" src="key/sheet_comp.jpg" alt="עשרה פריימים מקוווים"></div>
+  <div class="gallery" style="margin-top:10px">
+    <div><img src="key/close_head_1.0.jpg" alt="קרוב ראש 1s"><div class="muted">שולי כיפה/שיער · 0:01</div></div>
+    <div><img src="key/close_head_66.0.jpg" alt="קרוב ראש 66s"><div class="muted">שולי כיפה/שיער · 0:66</div></div>
+    <div><img src="key/close_shoulders_8.0.jpg" alt="כתפיים 8s"><div class="muted">כתפיים מלאות · 0:08</div></div>
+    <div><img src="key/close_shoulders_25.0.jpg" alt="ידיים 25s"><div class="muted">ידיים בתנועה, אלפא רכה · 0:25</div></div>
+  </div>
+</div>
+<div class="card"><h2>🎬 שוטים + אלמנטים גרפיים (תכנון AE)</h2>
+  <div class="muted" style="margin-bottom:8px">הגרפיקה מתוכננת בסגנון מושן-גרפיקס של After Effects (פיידים, trim path, typography). לא רונדר ב-AE בשלב הזה — רק תיאור לכל שוט, לביצוע אחרי האישור. כל שוט ב-רול הוא לפחות 3 שניות.</div>
+  <div id="shots"></div>
+</div>
+<div class="card" id="cutsCard" style="display:none"><h2>✂️ הצעות חיתוך (לא יבוצעו בלי אישור)</h2><div id="cuts"></div></div>
+<div class="card"><h2>📝 כתוביות (אפשר לערוך, *מילה* = הדגשה בכתום)</h2>
+  <div class="muted">סגנון A: שורה אחת, בלי פסיקים ובלי מקפים. תוקנו מונחים (מנהג ספרד, פלג המנחה, מוצאי שבת, נר איש וביתו, הרב עובדיה, הרב פריד).</div>
+  <div id="caps"></div>
+  <button id="saveCaps">שמירת הכתוביות</button> <span id="capsSt" class="muted"></span>
+</div>
+</div></div>
+<script>
+const P={"id": "mitarchim-shabbat", "title": "מתארחים בשבת", "dur": 68.63, "captions": [[0.63, 1.65, "ושוב שלום לחברי קהילת"], [1.65, 2.37, "כסף חכם"], [2.79, 4.47, "מי שהולך להתארח בשבת"], [4.47, 5.49, "חנוכה נגיד אצל ההורים"], [5.85, 6.69, "איפה הוא צריך להדליק"], [6.69, 7.29, "נרות *חנוכה*?"], [7.29, 8.73, "בבית שלו אצל ההורים?"], [8.73, 9.99, "מה קורה במוצאי שבת?"], [9.99, 10.95, "אז הכלל הוא שבנר"], [10.95, 11.67, "חנוכה יש דין"], [12.03, 13.05, "שנר *איש וביתו* צריך"], [13.05, 14.19, "להדליק בבית שיש לך"], [14.19, 15.03, "קשר אליו"], [15.03, 15.87, "זה לא אומר שהבית"], [15.87, 16.95, "חייב להיות בבעלותך"], [16.95, 18.03, "גם בית שאתה מתארח"], [18.03, 19.29, "בו אוכל וישן שם"], [19.29, 20.61, "יכול להיחשב הבית שלך"], [20.61, 21.45, "לעניין ההדלקה"], [21.45, 22.65, "לכן מי שנוסע להתארח"], [22.65, 23.79, "בשבת וגם ישן אצל"], [23.79, 24.63, "המארחים *שלוש*"], [24.63, 25.11, "האפשרויות:"], [25.11, 25.41, "הכי טוב"], [25.83, 26.91, "להדליק בבית שלו לפני"], [26.91, 27.81, "שהוא יוצא כמובן אחרי"], [27.81, 28.83, "*פלג המנחה* עם מספיק"], [28.83, 29.97, "שמן עד חצי שעה"], [29.97, 30.75, "אחרי צאת הכוכבים"], [31.17, 32.13, "ואם הוא יוצא מוקדם"], [32.13, 33.27, "יותר אפשר למנות *שליח*"], [33.27, 34.23, "שידליק בבית שלו"], [34.53, 35.43, "הוא יכול גם לקיים"], [35.43, 36.51, "את המצווה אצל המארחים"], [36.51, 38.07, "*מנהג ספרד* כשמתארחים אצל"], [38.07, 39.03, "ההורים ואוכלים אצלם"], [39.45, 40.83, "יוצאים בהדלקה של ההורים"], [40.83, 42.57, "וטוב להשתתף איתם בפרוטה"], [42.57, 43.53, "לגבי *מוצאי שבת*:"], [43.53, 44.19, "אז אם נשארים"], [44.67, 45.93, "אצל המארחים גם בלילה"], [45.93, 46.77, "של מוצאי שבת אפשר"], [46.77, 47.79, "לקיים שם את ההדלקה"], [47.79, 49.23, "אבל אם חוזרים הביתה"], [49.23, 50.37, "יש אומרים כך אומר"], [50.37, 51.81, "הרב *עובדיה* שצריך להדליק"], [51.81, 52.47, "בבית?"], [52.47, 53.01, "בבית שלך?"], [53.01, 53.85, "הרבה פוסקים אומרים:"], [53.85, 54.81, "אם ההורים גרים בעיר"], [54.81, 55.83, "אחרת קשה למנות שליח"], [55.83, 56.97, "שידליק בבית בזמן"], [56.97, 57.99, "אפשר להישאר אצל ההורים"], [57.99, 59.79, "מוצאי שבת לאכול שם"], [60.09, 60.69, "ולהדליק שם"], [61.29, 62.07, "את ההדלקה"], [62.07, 63.09, "לבני ספרד במקרה הזה"], [63.09, 64.17, "יוצאים בהדלקת ההורים"], [64.17, 65.37, "וטוב להשתתף בפרוטה"], [65.79, 66.51, "וככה גם מורה"], [66.87, 67.71, "הרב *פריד* להלכה"]], "shots": [{"id": "open", "a": 0, "b": 7.2, "layout": "full", "kind": "title", "desc_he": "פתיחה: הרב במסך מלא עם פס «לומדים כהלכה באמת»", "graphics_ae": "פס «לומדים כהלכה באמת» נכנס בפייד 0.4 ש' (top 1172). כתוביות בשורה אחת בתיבה כהה (Heebo 700 52px, מילת מפתח 800 1.2em ‎#F4B66A) עם כניסה קצרה (opacity+Y 8–12 פריימים, ease-out). ב-AE: Text Animator / Range Selector או Essential Graphics, בלי תנועה על הרב."}, {"id": "m0", "a": 7.2, "b": 13.05, "layout": "split", "kind": "media", "prompt": "Photorealistic 3:2 cinematic b-roll still in a warm Israeli family home before Hanukkah: an adult guest, seen from behind with face fully out of frame, considering a small unlit hanukkiah on a side table while the family home feels welcoming in the background. Respectful Jewish setting, natural warm light, authentic domestic details, correct hands, no text, no letters, no logos, no recognizable faces.", "desc_he": "אורח שוקל היכן להדליק חנוכייה בבית המשפחה", "file": "assets/broll/m0.mp4", "still": "assets/broll/m0.png", "graphics_ae": "פאנל ב-רול נכנס מלמטה ב-0.5 ש' בלבד (top 1222, גובה 698, רוחב מלא, מסכה רכה למעלה). הרב לא זז ולא קטן. כרטיסיות טיפוגרפיות קטנות «הבית שלו | בית ההורים» (shape layers + trim path, stagger 6 פריימים). הכתוביות יורדות ‎+115px מעל הפאנל.", "broll_dur": 5.85, "has_preview": false}, {"id": "full1", "a": 13.05, "b": 22.65, "layout": "full", "kind": "none", "desc_he": "הרב במסך מלא", "graphics_ae": "הפאנל יוצא בפייד 0.5 ש'. כרטיס טיפוגרפי קצר למושג «נר איש וביתו» (קו נמשך מתחת למילים, 10–12 פריימים). לא כרטיס קלף — אין פסוק מצוטט."}, {"id": "m1", "a": 22.65, "b": 28.83, "layout": "split", "kind": "media", "prompt": "Photorealistic 3:2 b-roll still at the entrance of an Israeli home before Shabbat: an adult traveler, face not visible, setting a safe, stable hanukkiah with ample oil on a table before leaving with a small overnight bag. Warm late afternoon light, respectful Jewish setting, correct hands, no text, no letters, no logos, no recognizable faces.", "desc_he": "הדלקת חנוכייה בבית לפני יציאה לשבת", "file": "assets/broll/m1.mp4", "still": "assets/broll/m1.png", "graphics_ae": "פאנל ב-רול ≥3 ש' (כאן 6.2 ש'). מונה «3 אפשרויות» בפינה, והאפשרות הראשונה מודגשת: «להדליק בבית לפני היציאה / אחרי פלג המנחה». AE: מספר בbadge + טקסט staggered, easing.", "broll_dur": 6.18, "has_preview": false}, {"id": "full2", "a": 28.83, "b": 39.45, "layout": "full", "kind": "none", "desc_he": "הרב במסך מלא", "graphics_ae": "אפשרויות 2–3 כטיפוגרפיה: «למנות שליח» ואחר כך «אצל המארחים». אחרי 36.5: תג «מנהג ספרד» + שורת «יוצאים בהדלקת ההורים / השתתפות בפרוטה». AE: lower-third נקי, לא מכסה כתפיים."}, {"id": "m2", "a": 39.45, "b": 45.93, "layout": "split", "kind": "media", "prompt": "Photorealistic 3:2 b-roll still of an Israeli family dining table after Shabbat, with a hanukkiah placed safely nearby and an adult guest and hosts shown only from shoulders down sharing a calm meal. Warm home lighting, respectful Jewish setting, correct hands, no text, no letters, no logos, no recognizable faces.", "desc_he": "אורחים נשארים לסעודה ולהדלקה אצל המארחים", "file": "assets/broll/m2.mp4", "still": "assets/broll/m2.png", "graphics_ae": "פאנל ב-רול של סעודה/הדלקה אצל המארחים. מעבר פרק «לגבי מוצאי שבת» כפס דק נכנס ב-wipe אופקי (~8 פריימים) בראש אזור הכתוביות.", "broll_dur": 6.48, "has_preview": false}, {"id": "full3", "a": 45.93, "b": 55.83, "layout": "full", "kind": "none", "desc_he": "הרב במסך מלא", "graphics_ae": "לוח ייחוס קצר «הרב עובדיה» (שם בלבד, לא כרטיס פסוק) כשאומרים את שמו, ואחר כך «הרבה פוסקים». AE: lower-third 0.4 ש' fade, יציאה רכה."}, {"id": "m3", "a": 55.83, "b": 62.07, "layout": "split", "kind": "media", "prompt": "Photorealistic 3:2 b-roll still in a modest Israeli family dining room after Shabbat: adult guest and hosts, faces outside the frame, seated around a table with a lit hanukkiah safely on a nearby sideboard. Calm warm evening atmosphere, respectful Jewish setting, correct hands, no text, no letters, no logos, no recognizable faces.", "desc_he": "הדלקת חנוכייה אצל ההורים במוצאי שבת", "file": "assets/broll/m3.mp4", "still": "assets/broll/m3.png", "graphics_ae": "פאנל ב-רול של הדלקה אצל ההורים במוצאי שבת (≥3 ש', כאן 6.2 ש'). תג «לבני ספרד» + «השתתפות בפרוטה».", "broll_dur": 6.24, "has_preview": false}, {"id": "fullEnd", "a": 62.07, "b": 65.23, "layout": "full", "kind": "none", "desc_he": "הרב במסך מלא", "graphics_ae": "מסך מלא, בלי פאנל. הכנה לפס הסיום."}, {"id": "close", "a": 65.23, "b": 68.63, "layout": "full", "kind": "title", "desc_he": "סיום: פס «לומדים כהלכה באמת» חוזר", "graphics_ae": "פס «לומדים כהלכה באמת» חוזר ב-3.4 ש' האחרונות. פייד לסיום 0.5 ש' ל־#18182A. כתובית «הרב פריד להלכה»."}], "sections": [{"a": 0.0, "b": 7.2, "head_src": 556.0, "scale": 1.198, "x": -106.9, "y": -380.2}, {"a": 7.2, "b": 13.05, "head_src": 565.0, "scale": 1.206, "x": -111.2, "y": -395.5}, {"a": 13.05, "b": 22.65, "head_src": 554.0, "scale": 1.1963, "x": -106.0, "y": -376.8}, {"a": 22.65, "b": 39.45, "head_src": 538.0, "scale": 1.1824, "x": -98.5, "y": -350.2}, {"a": 39.45, "b": 45.93, "head_src": 544.0, "scale": 1.1876, "x": -101.3, "y": -360.1}, {"a": 45.93, "b": 55.83, "head_src": 551.0, "scale": 1.1936, "x": -104.6, "y": -371.8}, {"a": 55.83, "b": 62.07, "head_src": 518.0, "scale": 1.1655, "x": -89.4, "y": -317.9}, {"a": 62.07, "b": 68.63, "head_src": 539.0, "scale": 1.1833, "x": -99.0, "y": -351.9}], "music": {"file": "assets/music/track_1.mp3", "volume": 0.055, "duck": false, "options": ["assets/music/track_1.mp3", "assets/music/track_1_loop.mp3"], "mood": "Warm reflective gentle acoustic", "beat_bpm": 100, "beat_note_he": "לטראק הקיים יש פעימה ברורה בסביבות 100 BPM. העוצמה קבועה (0.055), בלי הדממה תחת הדיבור."}, "cuts_suggested": [], "notes_key": "3a4ea121-fb80-46e9-b979-f0c62acc0143", "caps_key": "a40b2aa7-ac2e-40b4-9cc0-939d79cec869", "approve_key": "d7b432c3-6eb2-4e17-8836-a7ad553f1dd8", "background": {"file": "assets/bg-studio.jpg", "status": "chosen by Yehuda 3.12", "source": "studio.jpg מ-v6 (קיר כהה, מדף, צמח, מנורה חמה, טיפה מטושטש)", "note_he": "יהודה בחר ב-3.12 את רקע הסטודיו מ-v6 כמו שהוא (קיר כהה, מדף, צמח, מנורה חמה, טיפה מטושטש), בלי וריאציות.", "layers": ["#bgp = תמונת רקע 1080×1920, ניתנת להחלפה", "#sp = speaker.webm עם אלפא מעל הרקע, scale לפי קטע כך שהכיפה ב-288px"]}, "versions": {"has_mekir_hook": false, "hook_phrase": "מכיר את כסף חכם?", "found_instead": "ושוב שלום לחברי קהילת כסף חכם", "A": {"name_he": "גרסה א׳ — עם הברכה בפתיחה", "in_src": 0.0, "out_src": 68.63, "dur": 68.63, "note_he": "הסרטון המלא, כולל «ושוב שלום לחברי קהילת כסף חכם» ב-0:00.6–0:02.4."}, "B": {"name_he": "גרסה ב׳ — בלי הברכה, ישר לגוף הסרטון", "in_src": 2.79, "out_src": 68.63, "dur": 65.84, "note_he": "מתחיל ב-0:02.8 («מי שהולך להתארח בשבת חנוכה…»). אין בסרטון הזה את השאלה «מכיר את כסף חכם?». אם רוצים גרסה בלי הברכה, זה נקודת ההתחלה. שימו לב: פס הכותרת של 7 ש' יישב אז על תחילת הדיון — אולי לקצר אותו."}, "greeting": {"start": 0.63, "end": 2.37, "text": "ושוב שלום לחברי קהילת כסף חכם"}, "talk_starts": 2.79}, "key_check": {"dir": "key-check/", "summary_he": "הקי הכללי טוב: המסך הירוק יורד, החולצה הלבנה בלי ספיל ירוק ניכר, הכתפיים מלאות, הזקן והכיפה נקיים יחסית. יש שוליים קשיחים/כהים קלות סביב המעיל והכיפה, ובידיים בתנועה (בערך 0:25 ו-0:66) האלפא רכה יותר. מיקום הכיפה נע בתוך קטע (למשל ~0:01 הכיפה גבוהה מהיעד 288px) כי ה-scale הוא לפי חציון הקטע."}, "banner": [[0.25, 7.0], [65.23, 68.63]]},STORE="https://riddle-store-yh.netlify.app/api/store?id=";
+const $=id=>document.getElementById(id),esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const fmt=t=>{t=Math.max(0,t);const m=Math.floor(t/60),s=(t-60*m);return m+":"+(s<10?"0":"")+s.toFixed(1)};
+async function sget(k){try{const r=await fetch(STORE+k,{cache:"no-store"});if(r.status===404)return null;if(!r.ok)throw r.status;return r.json()}catch(e){return null}}
+async function sput(k,d){const r=await fetch(STORE+k,{method:"PUT",headers:{"Content-Type":"application/json"},body:JSON.stringify(d)});if(!r.ok)throw r.status}
+function seek(t){const v=$("pv");v.currentTime=t;v.play().catch(()=>{})}
+document.addEventListener("click",e=>{const t=e.target.closest("[data-t]");if(t)seek(+t.dataset.t)});
+let notes=[],caps={edits:{}},appr=null;
+function capsIn(a,b){return P.captions.map((c,i)=>[c,i]).filter(([c])=>c[0]<b&&c[1]>a).map(([c,i])=>esc((caps.edits[i]??c[2]).replace(/\*/g,""))).join(" · ")}
+function visual(s){
+ if(s.kind==="media"){if(s.has_preview)return `<div class="vis"><video src="media/${s.id}.mp4" poster="thumbs/${s.id}.jpg" muted loop playsinline preload="none" onclick="this.paused?this.play():this.pause()"></video></div>`;
+  return `<div class="vis" style="flex-direction:column"><div>🖼️ תצוגה בהמשך</div><div style="opacity:.85">${esc(s.desc_he||"")}</div></div>`;}
+ return `<div class="vis">${s.kind==="title"?"🏷️ פס כותרת":"👤 הרב במסך מלא"}</div>`}
+function renderShots(){$("shots").innerHTML=P.shots.map(s=>{const n=notes.filter(x=>x.shot===s.id).map(x=>`<div class="muted">💬 ${esc(x.text)}</div>`).join("");
+ const broll=s.kind==="media"?`<div class="muted">ב-רול ${s.broll_dur||((s.b-s.a).toFixed(1))} ש' (מינימום 3 ש')</div>`:"";
+ return `<div class="shot">${visual(s)}<div><span class="tc" data-t="${s.a}">${fmt(s.a)}–${fmt(s.b)}</span><span class="badge ${s.layout}">${s.layout==="split"?"חצי-חצי (תמונה בחצי התחתון, הרב לא זז)":"מסך מלא"}</span>
+ <div><b>${esc(s.desc_he||"")}</b></div>${broll}<div class="capsin">כתוביות: ${capsIn(s.a,s.b)}</div>${s.prompt?`<div class="prompt">${esc(s.prompt)}</div>`:""}
+ ${s.graphics_ae?`<div class="ae"><b>AE · </b>${esc(s.graphics_ae)}</div>`:""}
+ ${n}<textarea data-shot="${s.id}" data-t0="${s.a}" placeholder="הערה לשוט הזה…"></textarea><button data-save="${s.id}">שמירת הערה</button></div></div>`}).join("")}
+document.addEventListener("click",async e=>{const b=e.target.closest("[data-save]");if(!b)return;const ta=document.querySelector(`textarea[data-shot="${b.dataset.save}"]`);if(!ta.value.trim())return;
+ b.disabled=true;const cur=(await sget(P.notes_key))||[];cur.push({video:P.id,shot:b.dataset.save,t:+ta.dataset.t0,text:ta.value.trim(),status:"new",at:new Date().toISOString()});await sput(P.notes_key,cur);notes=cur;ta.value="";renderShots();b.disabled=false});
+function renderCaps(){$("caps").innerHTML=P.captions.map((c,i)=>`<div class="caprow"><span class="tc" data-t="${c[0]}">${fmt(c[0])}–${fmt(c[1])}</span><input data-i="${i}" value="${esc(caps.edits[i]??c[2])}" class="${caps.edits[i]!=null?"ed":""}"></div>`).join("")}
+$("saveCaps").onclick=async()=>{const ed={};document.querySelectorAll("#caps input").forEach(el=>{const i=+el.dataset.i;if(el.value.trim()!==P.captions[i][2])ed[i]=el.value.trim()});
+ caps={edits:ed,at:new Date().toISOString()};await sput(P.caps_key,caps);$("capsSt").textContent="נשמר ✓ ("+Object.keys(ed).length+" שינויים)";renderCaps();renderShots()};
+function renderMusic(){const cur=(appr&&appr.music)||P.music.file;$("music").innerHTML=P.music.options.map(m=>{const f=m.split("/").pop();return `<div class="mus"><input type="radio" name="mu" value="${m}" ${m===cur?"checked":""}><audio controls preload="none" src="music/${f}"></audio></div><div class="muted">${f}</div>`}).join("");
+ const bits=[];if(P.music.mood)bits.push("אווירה מוצעת: "+P.music.mood);if(P.music.beat_note_he)bits.push(P.music.beat_note_he);else bits.push("עוצמה קבועה, בלי הדממה תחת הדיבור");$("mood").textContent=bits.join(" · ")}
+function renderAppr(){$("appr").innerHTML=appr&&appr.approved?`<span class="ok">אושר ✓ ${new Date(appr.at).toLocaleString("he-IL")}</span>`:"עוד לא אושר"}
+$("approve").onclick=async()=>{const mu=(document.querySelector("input[name=mu]:checked")||{}).value||P.music.file;appr={approved:true,music:mu,general:$("gen").value.trim(),at:new Date().toISOString()};await sput(P.approve_key,appr);renderAppr()};
+function renderVersions(){
+  const v=P.versions;
+  $("verWarn").innerHTML=v.has_mekir_hook
+    ? "נמצאה השאלה «מכיר את כסף חכם?». הסטוריבורד מכסה את שתי הגרסאות."
+    : `השאלה «${esc(v.hook_phrase)}» <b>לא מופיעה</b> בסרטון הזה (נבדק בתמלול המילה-במילה, כולל ביטחון גבוה). מה שיש בפתיחה הוא ברכה: «${esc(v.found_instead)}». למטה שתי גרסאות אפשריות לפי הברכה הזו, אם תרצו בכל זאת חיתוך בפתיחה.`;
+  $("versions").innerHTML=[v.A,v.B].map(x=>`<div class="ver"><b>${esc(x.name_he)}</b><div><span class="tc" data-t="${x.in_src}">${fmt(x.in_src)}–${fmt(x.out_src)}</span> · אורך ${x.dur.toFixed(1)} ש'</div><div class="muted">${esc(x.note_he)}</div></div>`).join("")
+    + `<div class="muted">ברכה: <span class="tc" data-t="${v.greeting.start}">${fmt(v.greeting.start)}–${fmt(v.greeting.end)}</span>. תחילת הגוף: <span class="tc" data-t="${v.talk_starts}">${fmt(v.talk_starts)}</span>.</div>`;
+}
+$("bgnote").textContent=(P.background&&P.background.note_he)||"";
+$("keySum").textContent=(P.key_check&&P.key_check.summary_he)||"";
+if(P.cuts_suggested&&P.cuts_suggested.length){$("cutsCard").style.display="";$("cuts").innerHTML=P.cuts_suggested.map(c=>`<div><span class="tc" data-t="${c.start}">${fmt(c.start)}–${fmt(c.end)}</span> ${esc(c.reason_he)}</div>`).join("")}
+renderShots();renderCaps();renderMusic();renderAppr();renderVersions();
+(async()=>{try{[notes,caps,appr]=await Promise.all([sget(P.notes_key),sget(P.caps_key),sget(P.approve_key)]);notes=notes||[];caps=caps||{edits:{}}}catch(e){notes=[];caps={edits:{}}}
+ renderShots();renderCaps();renderMusic();renderAppr()})();
+</script></body></html>
