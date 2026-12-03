@@ -1,6 +1,19 @@
 {
   "books": [
     {
+      "id": "mitarchim",
+      "name": "מתארחים בשבת",
+      "title": "מתארחים בשבת חנוכה — איפה מדליקים",
+      "poster": "mitarchim.jpg",
+      "duration": "1:08",
+      "versions": [
+        {
+          "file": "mitarchim-A-v1.mp4",
+          "label": "גרסה א׳ — עם הברכה «ושוב שלום לחברי קהילת כסף חכם»"
+        }
+      ]
+    },
+    {
       "id": "A",
       "name": "מעשר כספים",
       "title": "מקור וחיוב",
