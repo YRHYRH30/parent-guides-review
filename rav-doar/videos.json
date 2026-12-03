@@ -1,11 +1,36 @@
 {
   "books": [
     {
+      "id": "hadlakat",
+      "name": "זמן הדלקת נרות",
+      "title": "זמן הדלקת נרות חנוכה בערב ומוצאי שבת",
+      "poster": "hadlakat.jpg",
+      "duration": "1:38",
+      "versions": [
+        {
+          "file": "hadlakat-A-nomusic-v1.mp4",
+          "label": "גרסה א׳ · בלי מוזיקה"
+        },
+        {
+          "file": "hadlakat-A-v1.mp4",
+          "label": "גרסה א׳ — עם הברכה"
+        },
+        {
+          "file": "hadlakat-B-nomusic-v1.mp4",
+          "label": "גרסה ב׳ · בלי מוזיקה"
+        },
+        {
+          "file": "hadlakat-B-v1.mp4",
+          "label": "גרסה ב׳ — בלי הברכה"
+        }
+      ]
+    },
+    {
       "id": "mitarchim",
       "name": "מתארחים בשבת",
       "title": "מתארחים בשבת חנוכה — איפה מדליקים",
       "poster": "mitarchim.jpg",
-      "duration": "",
+      "duration": "1:05",
       "versions": [
         {
           "file": "mitarchim-A-nomusic-v1.mp4",
@@ -13,7 +38,7 @@
         },
         {
           "file": "mitarchim-A-v1.mp4",
-          "label": "גרסה א׳ — עם הברכה «ושוב שלום לחברי קהילת כסף חכם»"
+          "label": "גרסה א׳ — עם הברכה"
         },
         {
           "file": "mitarchim-B-nomusic-v1.mp4",
