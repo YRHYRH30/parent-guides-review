@@ -5,7 +5,7 @@
       "name": "זמן הדלקת נרות",
       "title": "זמן הדלקת נרות חנוכה בערב ומוצאי שבת",
       "poster": "hadlakat.jpg",
-      "duration": "1:38",
+      "duration": "",
       "versions": [
         {
           "file": "hadlakat-A-nomusic-v2.mp4",
@@ -35,6 +35,10 @@
         {
           "file": "mitarchim-A-nomusic-v2.mp4",
           "label": "גרסה א׳ · בלי מוזיקה · v2"
+        },
+        {
+          "file": "mitarchim-A-nomusic-v3.mp4",
+          "label": "גרסה א׳ · v3 · בלי מוזיקה"
         },
         {
           "file": "mitarchim-A-v2.mp4",
