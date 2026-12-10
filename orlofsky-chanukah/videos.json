@@ -1,0 +1,19 @@
+{
+ "books": [
+  {
+   "id": "orlofsky",
+   "name": "Orlofsky",
+   "title": "איך שומרים על אור החנוכה כל השנה?",
+   "poster": "poster.jpg",
+   "duration": "3:48",
+   "default": true,
+   "versions": [
+    {
+     "file": "review.mp4",
+     "label": "הסרטון המלא (פתיח, כותרת וכתוביות) – לתיקון מילים",
+     "captions": "captions.json"
+    }
+   ]
+  }
+ ]
+}
