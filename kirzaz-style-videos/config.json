@@ -1,0 +1,191 @@
+{
+  "site_id": "kirzaz-style-videos",
+  "page_title": "קיר זז — סקירת סרטונים",
+  "heading": "קיר זז",
+  "subtitle": "כל 14 הסרטונים לצפייה ולהערות",
+  "logo": "logo.png",
+  "logo_alt": "לוגו קראנץ׳ סטודיו AI",
+  "store_url": "https://riddle-store-yh.netlify.app/api/store?id=",
+  "notes_key": "420cf9cb-0489-4b3b-987c-6ccd71660d6e",
+  "theme": {
+    "BRAND": "#4b2a86",
+    "BTN": "#4b2a86",
+    "ACCENT": "#e8863a"
+  },
+  "videos": [
+    {
+      "id": "kirzaz-ech-oved-v1",
+      "name": "איך עובד הקסם",
+      "title": "איך עובד הקסם",
+      "poster": "kirzaz_ech_oved_v1-poster.jpg",
+      "versions": [
+        {
+          "file": "kirzaz_ech_oved_v1.mp4",
+          "label": "v1 (הנוכחית)"
+        }
+      ]
+    },
+    {
+      "id": "kirzaz-ech-oved-v2",
+      "name": "איך עובד הקסם 2",
+      "title": "איך עובד הקסם 2",
+      "poster": "kirzaz_ech_oved_v2-poster.jpg",
+      "versions": [
+        {
+          "file": "kirzaz_ech_oved_v2.mp4",
+          "label": "v1 (הנוכחית)"
+        }
+      ]
+    },
+    {
+      "id": "kirzaz-gimur-v1",
+      "name": "הגימור",
+      "title": "הגימור",
+      "poster": "kirzaz_gimur_v1-poster.jpg",
+      "versions": [
+        {
+          "file": "kirzaz_gimur_v1.mp4",
+          "label": "v1 (הנוכחית)"
+        }
+      ]
+    },
+    {
+      "id": "kirzaz-kesem-v1",
+      "name": "הקסם 1",
+      "title": "הקסם 1",
+      "poster": "kirzaz_kesem_v1-poster.jpg",
+      "versions": [
+        {
+          "file": "kirzaz_kesem_v1.mp4",
+          "label": "v1 (הנוכחית)"
+        }
+      ]
+    },
+    {
+      "id": "kirzaz-kesem-v2",
+      "name": "גם וגם",
+      "title": "גם וגם",
+      "poster": "kirzaz_kesem_v2-poster.jpg",
+      "versions": [
+        {
+          "file": "kirzaz_kesem_v2.mp4",
+          "label": "v1 (הנוכחית)"
+        }
+      ]
+    },
+    {
+      "id": "kirzaz-mekomot-v1",
+      "name": "מלא מקומות",
+      "title": "מלא מקומות",
+      "poster": "kirzaz_mekomot_v1-poster.jpg",
+      "versions": [
+        {
+          "file": "kirzaz_mekomot_v1.mp4",
+          "label": "v1 (הנוכחית)"
+        }
+      ]
+    },
+    {
+      "id": "kirzaz-mekomot-v2",
+      "name": "מלא מקומות 2",
+      "title": "מלא מקומות 2",
+      "poster": "kirzaz_mekomot_v2-poster.jpg",
+      "versions": [
+        {
+          "file": "kirzaz_mekomot_v2.mp4",
+          "label": "v1 (הנוכחית)"
+        }
+      ]
+    },
+    {
+      "id": "kirzaz-sheket-v1",
+      "name": "שקט 1",
+      "title": "שקט 1",
+      "poster": "kirzaz_sheket_v1-poster.jpg",
+      "versions": [
+        {
+          "file": "kirzaz_sheket_v1.mp4",
+          "label": "v1 (הנוכחית)"
+        }
+      ]
+    },
+    {
+      "id": "kirzaz-sheket-v2",
+      "name": "שקט 2",
+      "title": "שקט 2",
+      "poster": "kirzaz_sheket_v2-poster.jpg",
+      "versions": [
+        {
+          "file": "kirzaz_sheket_v2.mp4",
+          "label": "v1 (הנוכחית)"
+        }
+      ]
+    },
+    {
+      "id": "kirzaz-sheket-v3",
+      "name": "שקט 3",
+      "title": "שקט 3",
+      "poster": "kirzaz_sheket_v3-poster.jpg",
+      "versions": [
+        {
+          "file": "kirzaz_sheket_v3.mp4",
+          "label": "v1 (הנוכחית)"
+        }
+      ]
+    },
+    {
+      "id": "kirzaz-siyur-v1",
+      "name": "סיור במקום",
+      "title": "סיור במקום",
+      "poster": "kirzaz_siyur_v1-poster.jpg",
+      "versions": [
+        {
+          "file": "kirzaz_siyur_v1.mp4",
+          "label": "v1 (הנוכחית)"
+        }
+      ]
+    },
+    {
+      "id": "kirzaz-siyur-v2",
+      "name": "סיור במקום 2",
+      "title": "סיור במקום 2",
+      "poster": "kirzaz_siyur_v2-poster.jpg",
+      "versions": [
+        {
+          "file": "kirzaz_siyur_v2.mp4",
+          "label": "v1 (הנוכחית)"
+        }
+      ]
+    },
+    {
+      "id": "kirzaz-yom-v1",
+      "name": "יום אחד",
+      "title": "יום אחד",
+      "poster": "kirzaz_yom_v1-poster.jpg",
+      "versions": [
+        {
+          "file": "kirzaz_yom_v1.mp4",
+          "label": "v1 (הנוכחית)"
+        }
+      ]
+    },
+    {
+      "id": "kirzaz-yom-v2",
+      "name": "יום אחד 2",
+      "title": "יום אחד 2",
+      "poster": "kirzaz_yom_v2-poster.jpg",
+      "versions": [
+        {
+          "file": "kirzaz_yom_v2.mp4",
+          "label": "v1 (הנוכחית)"
+        }
+      ]
+    }
+  ],
+  "project": "קיר זז",
+  "client": "קיר זז",
+  "agent_name": "סטודיו וידאו",
+  "agent_id": "b65dc4ff-6f87-482b-8cfe-184b1ecf543e",
+  "wa_number": "972559189249",
+  "defaults_rev": "kirzaz-2026-12-28"
+}
